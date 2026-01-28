@@ -1,6 +1,4 @@
-# Product Brief – RTH (Reach the Host)
-
-**Modern network emulation platform powered by Incus and LXC containers**
+**RTH (Reach the Host) – modern network emulation platform powered by Incus and LXC containers**
 
 # Цель проекта
 
