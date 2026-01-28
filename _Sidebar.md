@@ -1,10 +1,6 @@
-### Навигация проекта
-* [[Product Brief]]
+### Navigation
+* [[Home]]
 * [[MVP Feature Scope]]
-* [[High-level Architecture Diagram]]
+* [[High‐level Architecture Diagram]]
 * [[Deployment & Environment Setup]]
 * [[API Contract]]
-
----
-
-* [Вернуться в репозиторий](https://github.com/lesha-filimonov/RTH)
