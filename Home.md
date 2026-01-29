@@ -1,43 +1,43 @@
-**RTH (Reach the Host) – modern network emulation platform powered by Incus and LXC containers**
+**RTH (Reach the Host) – a modern network emulation platform powered by Incus and LXC containers**
 
-# Цель проекта
+# Project Goal
 
-Разработка лёгкой, быстрой и современной среды для создания, тестирования и обучения сетевым технологиям на базе **Incus** (форк LXD) с использованием контейнеров **LXC** (взамен Docker) и виртуальных машин QEMU.
+Developing a lightweight, fast, and modern environment for creating, testing, and learning network technologies based on **Incus** (an LXD fork) using **LXC** containers (instead of Docker) and QEMU virtual machines.
 
-# Решаемая проблема
+# Problem Statement
 
-Традиционные инструменты сетевой эмуляции (GNS3, EVE-NG и подобные) часто сталкиваются со следующими проблемами:
-- высокое потребление ресурсов (CPU, RAM)
-- долгий запуск и остановка топологий
-- сложная настройка гипервизоров и сетей
-- зависимость от устаревших технологий виртуализации
-- ограниченная производительность в образовательных и инженерных сценариях
+Traditional network emulation tools (GNS3, EVE-NG, etc.) often face the following challenges:
+- High resource consumption (CPU, RAM)
+- Slow startup and shutdown times for topologies
+- Complex hypervisor and network configuration
+- Dependence on legacy virtualization technologies
+- Limited performance in educational and engineering scenarios
 
-**RTH** даст тот же уровень функциональности, но с меньшими накладными расходами, быстрым запуском и нативной скоростью Linux благодаря LXC-контейнерам через Incus.
+**RTH** provides the same level of functionality with lower overhead, faster boot times, and native Linux performance by leveraging LXC containers via Incus.
 
-# Целевая аудитория
+# Target Audience
 
-- Студенты и преподаватели сетевых курсов (CCNA, CCNP, DevNet, HCIA, JNCIA и др.)
-- Сетевые инженеры и DevOps/SRE, которым нужна быстрая тестовая сеть
-- Энтузиасты homelab и self-hosted проектов
-- Авторы онлайн-курсов и образовательных платформ, желающие встроить автоматическую проверку лабораторных работ
-- Разработчики, тестирующие сетевые сценарии в CI/CD
+- Students and instructors of networking courses (CCNA, CCNP, DevNet, HCIA, JNCIA, etc.)
+- Network Engineers and DevOps/SREs requiring rapid test environments
+- Homelab and self-hosted enthusiasts
+- Online course authors and educational platforms looking for automated lab validation
+- Developers testing network scenarios in CI/CD pipelines
 
-# Ключевые ценности (Core Value Proposition)
+# Core Value Proposition
 
-- **LXC-контейнеры вместо Docker** – запуск полноценных контейнеров операционной системы
-- **Incus-native** – используем современный, активно развивающийся менеджер контейнеров (форк LXD)
-- **Простота и скорость** – дружелюбный интерфейс и мощный CLI для профессионалов
-- **Образовательный фокус** – возможность автоматизированной проверки выполненных лабораторных работ с обратной связью
-- **Полная открытость** – Apache License 2.0, без vendor lock-in, сообщество-driven развитие
+- **LXC Containers over Docker** – running full-fledged OS containers
+- **Incus-native** – built on a modern, actively developed container manager (LXD fork)
+- **Simplicity and Speed** – user-friendly interface combined with a powerful CLI for professionals
+- **Educational Focus** – automated lab verification with instant feedback
+- **Fully Open** – Apache License 2.0, no vendor lock-in, community-driven development
 
-# Текущий статус (MVP, целевая дата релиза – Q3, 2026)
+# Current Status (MVP, target release – Q3, 2026)
 
-- Базовая топология (2–5 узлов): Linux-хосты, роутеры (VyOS, FRR), простые свитчи
-- CLI-интерфейс: создание, запуск, остановка, консоль в узлы
-- Поддержка популярных образов из linuxcontainers.org
-- Локальный запуск на одной машине
-- Начальная версия веб-интерфейса (просмотр и базовое управление)
+- Basic topology (2–5 nodes): Linux hosts, routers (VyOS, FRR), simple switches
+- CLI interface: create, start, stop, and access node consoles
+- Support for popular images from linuxcontainers.org
+- Local execution on a single machine
+- Initial web interface (monitoring and basic management)
 
-**RTH – это не просто ещё один эмулятор сетей.**  
-Это инструмент, который делает сетевые лаборатории доступными, быстрыми и проверяемыми автоматически – особенно для образования и самообучения.
+**RTH is not just another network emulator.**  
+It is a tool designed to make network labs accessible, fast, and automatically verifiable—specifically tailored for education and self-study.
